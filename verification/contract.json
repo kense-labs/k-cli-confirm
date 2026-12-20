@@ -1,0 +1,8 @@
+{
+  "scope": "交互式操作确认解析器，识别 y/yes/n/no 及空输入默认值，非交互管道模式下无 --yes 时严格拒绝危险确认。",
+  "domain": "8 种输入文本 × 默认值 × 交互/管道模式共 32 组确认判定。",
+  "mutant": [
+    "    if !interactive {",
+    "    if !interactive && !default_yes {"
+  ]
+}
