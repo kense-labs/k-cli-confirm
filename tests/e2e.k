@@ -13,5 +13,11 @@ fn main() {
 
     let r3 = cli_confirm::confirm_choice("bad", false, false, true);
     assert(r3.ok && r3.accepted);
+    assert(cli_confirm::confirm_diagnostic(2) == "invalid_confirmation_input");
+    assert(cli_confirm::confirm_diagnostic(99) == "unknown_error");
+    let rn = cli_confirm::confirm_choice("no", true, true, false);
+    assert(rn.ok && !rn.accepted && !rn.used_default);
+    let e2 = cli_confirm::confirm_choice("maybe", true, true, false);
+    assert(!e2.ok && e2.rc == 2);
     print("E2E OK");
 }
