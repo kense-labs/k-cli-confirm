@@ -1,6 +1,6 @@
 package {
     name = "cli_confirm"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0810 K 操作确认 (开发与运维 / 命令行工具)"

@@ -1,4 +1,4 @@
-namespace core;
+namespace cli_confirm_core;
 
 import std;
 

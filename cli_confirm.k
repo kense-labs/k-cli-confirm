@@ -1,7 +1,7 @@
 namespace cli_confirm;
 
 import std;
-import .internal.core;
+import .internal.cli_confirm_core;
 
 struct ConfirmResult {
     ok:           bool = false,
@@ -24,7 +24,7 @@ fn confirm_choice(input: const u8[:], default_yes: bool, interactive: bool, assu
     if !interactive {
         return ConfirmResult { ok: false, rc: 1, accepted: false, used_default: false };
     }
-    let kind = core::parse_yn(input);
+    let kind = cli_confirm_core::parse_yn(input);
     if kind == 0 {
         return ConfirmResult { ok: true, rc: 0, accepted: default_yes, used_default: true };
     }
