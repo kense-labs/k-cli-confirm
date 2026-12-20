@@ -1,6 +1,6 @@
 # k-cli-confirm
 
-K0810 · 操作确认 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0810 · 操作确认 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 交互式操作确认解析器，识别 y/yes/n/no 及空输入默认值，非交互管道模式下无 --yes 时严格拒绝危险确认。
 
@@ -11,7 +11,7 @@ K0810 · 操作确认 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import cli_confirm;`：
 
 ```sh
-k add kense-labs/k-cli-confirm --version "^0.1.0"
+k add kense-labs/k-cli-confirm --version "^0.1.1"
 k lock
 k audit
 ```
