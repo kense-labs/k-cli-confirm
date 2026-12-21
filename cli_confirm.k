@@ -10,14 +10,14 @@ struct ConfirmResult {
     used_default: bool = false,
 }
 
-fn confirm_diagnostic(rc: i64) -> const u8[:] {
+inline fn confirm_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "non_interactive_requires_explicit_yes"; }
     if rc == 2 { return "invalid_confirmation_input"; }
     return "unknown_error";
 }
 
-fn confirm_choice(input: const u8[:], default_yes: bool, interactive: bool, assume_yes: bool) -> ConfirmResult {
+inline fn confirm_choice(input: const u8[:], default_yes: bool, interactive: bool, assume_yes: bool) -> ConfirmResult {
     if assume_yes {
         return ConfirmResult { ok: true, rc: 0, accepted: true, used_default: false };
     }
